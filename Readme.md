@@ -116,6 +116,10 @@ Ran on a 32-ticket golden set (`evals/golden_tickets.jsonl`, runner in `evals/ru
 
 No failure in the eval set sent a wrong answer, approved a refund, or invented a policy. When the agent is unsure, it escalates. That is the design, not an accident.
 
+## Where the loop starts and ends
+
+This is a live triage + draft engine, not yet a full automated support system. A ticket comes in through the demo or the `POST /tickets` API — not from an email inbox — the agent classifies it, retrieves the KB answer, and drafts a reply (or escalates it to a human). After human approval, the reply is not yet sent back to the customer automatically. Gmail / Zendesk ingest and send-after-approval are the next steps, not shipped yet.
+
 ## What it does NOT do
 
 - **No auto-send.** Every draft waits for human review. Nothing is sent to a customer without approval.
