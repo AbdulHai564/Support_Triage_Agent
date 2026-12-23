@@ -9,7 +9,7 @@ click==8.5.1
 cohere==5.21.1
 cryptography==51.0.1
 distro==1.9.0
-fastapi[standerd]==0.168.4
+fastapi[standard]==0.168.4
 fastavro==1.14.0
 fastembed==0.10.0
 filelock==4.6.2
