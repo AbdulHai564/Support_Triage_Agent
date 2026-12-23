@@ -1,0 +1,13 @@
+# Data Export
+
+## CSV task exports
+Every Taskly plan supports task export in CSV format. Owners, admins and members can export tasks from projects they can access; viewers cannot use the export feature. Open a project, select More > Export tasks and choose CSV. The resulting file includes task ID, title, description, status, assignee, due date, creation timestamp and last updated timestamp. Comments and attachment contents are not included in CSV exports. Each export supports up to 10,000 tasks; use project filters and multiple exports if the selected project contains more records. Timestamps are expressed in UTC and the file uses UTF-8 encoding.
+
+## Complete workspace exports
+Pro and Team workspace owners, including Team trial owners, can request a complete ZIP archive under Settings > Data > Export workspace. The archive includes projects, tasks, comments, membership roles and uploaded attachments, along with a JSON manifest describing the workspace. It does not contain passwords, API token secrets, authenticator secrets, payment card data or copies of files hosted in Google Drive. Drive attachment references are included instead. A workspace can start one complete export every 24 hours. Most exports complete within two hours, with larger archives taking up to 24 hours.
+
+## Downloading and troubleshooting
+When the archive is ready, Taskly sends a notification to the owner's registered email. The authenticated download link expires 24 hours after generation. If it expires, request another export once the 24-hour request limit allows. If an export remains Processing for more than 24 hours, contact support with the workspace ID and export job ID. An export is a snapshot taken when processing begins, so later edits may not appear. Taskly does not provide an automatic workspace restore from an exported ZIP; the archive is intended for portability, reporting and independent recordkeeping.
+
+## Before a plan change or deletion
+A workspace returning to Free loses access to complete ZIP exports, although CSV export remains available for accessible projects, including read-only projects. Request and download a complete export before a trial expires, a cancellation takes effect or a workspace is deleted. Deletion makes the workspace inaccessible immediately, even during its 30-day recovery period. Exported copies stored outside Taskly are not removed by Taskly account deletion. Store downloaded archives securely and restrict access to authorized personnel. For sensitive data handling questions, the data-retention-privacy article explains backup expiry and financial record retention separately from export availability.

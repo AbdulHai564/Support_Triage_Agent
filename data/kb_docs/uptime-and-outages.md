@@ -1,0 +1,13 @@
+# Uptime And Outages
+
+## Service availability target
+Taskly targets 99.9% monthly availability for its core web application and API. This is an operational target, not an automatic credit guarantee. In a 30-day month, 0.1% corresponds to approximately 43 minutes and 12 seconds. The public status page at https://status.taskly.example reports Web application, API, Authentication, Background jobs and Integrations separately. The page uses UTC and distinguishes Operational, Degraded performance, Partial outage, Major outage and Maintenance. An integration-specific failure does not necessarily mean that the core task application is unavailable.
+
+## Incident communication
+Taskly aims to publish an initial status update within 15 minutes of confirming a major incident and subsequent updates at least every 30 minutes while the incident remains active. Planned maintenance is announced at least 72 hours in advance whenever possible. Routine maintenance is normally scheduled between 02:00 and 04:00 UTC on Sundays. Status messages describe affected components, current impact and mitigation progress. An incident may be marked Monitoring after service recovers while engineers check stability. Root cause summaries for major incidents are targeted within five business days of resolution.
+
+## Distinguishing an outage from a local issue
+Check the status page first and compare the affected component with your symptoms. Try a supported browser in a private window, then a different network if available. If only one person cannot sign in, review password reset or two-factor authentication troubleshooting. If API clients receive HTTP 429, inspect rate-limit headers; this response normally indicates workspace quota exhaustion rather than a platform outage. Avoid repeatedly submitting task creation requests during a timeout because the initial request may have succeeded. Supported API task creation requests accept an Idempotency-Key retained for 24 hours.
+
+## Reporting and following up
+If the status page is operational but multiple teammates are affected, submit the workspace ID, impacted feature, first observed UTC timestamp, affected user count and any request ID or error message. Do not send credentials or sensitive task content. Taskly aims to acknowledge billing requests within one business day, but outage investigation follows incident severity rather than the billing queue. After recovery, refresh the application and verify recent changes before recreating tasks. Outages do not automatically trigger refunds or subscription credits; incident-related refund requests require separate review. The standard 14-day first-payment refund policy and 60-day duplicate-charge reporting window continue to apply independently.

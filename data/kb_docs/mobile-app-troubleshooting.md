@@ -1,0 +1,13 @@
+# Mobile App Troubleshooting
+
+## Supported devices and sign-in
+Taskly's native mobile app supports Android 12 or later and iOS 16 or later. Use the latest app version available for your device and keep at least 500 MB of free device storage for updates and local cache. Free, Pro and Team accounts use the same mobile application. Sign in with the email and password associated with your personal Taskly account, then complete two-factor authentication if enabled. Workspace billing and ownership transfer must be completed in the web application. Mobile sessions expire after 24 hours of inactivity or seven calendar days from sign-in, whichever occurs first.
+
+## Tasks not synchronizing
+The app caches recently opened projects for reading when offline. Offline edits are not supported; a connection is required to save task changes. Pull down on the project list to refresh after reconnecting. Under normal conditions, saved web changes should appear on mobile within 30 seconds. If the list is stale, check the selected workspace and active project filters. Force-close and reopen the app, then try another network. Check the status page if multiple devices are affected. Read-only projects remain read-only on mobile, including projects that exceed a downgraded plan's limits.
+
+## Missing notifications
+Open Personal settings > Notifications and confirm that assignment and due-date alerts are enabled. Allow notification permissions in Android or iOS settings and review battery optimization, focus modes and background restrictions. Due-date reminders are generated at 09:00 UTC on the due date when enabled. Push delivery normally occurs within two minutes but may be delayed by the device's notification service. Sign out and sign back in to refresh device registration if other checks fail. A missing mobile notification does not mean the task was deleted or that the workspace subscription failed.
+
+## Crashes, cache and support escalation
+Restart the device, install pending application updates and verify free storage. On Android, clear the app cache before considering clearing app data. On iOS, reinstall only after confirming that all necessary information is saved to the server. Clearing app data or reinstalling removes local cached content and requires a new sign-in. If the app still crashes, provide support with the device model, operating system version, app version, workspace ID, exact action triggering the crash and UTC timestamp. Never send account passwords, authenticator codes or complete private task screenshots. If web access works while mobile fails, include that observation so support can isolate the issue.

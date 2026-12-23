@@ -1,0 +1,13 @@
+# Browser Support
+
+## Supported desktop browsers
+Taskly supports the current and immediately previous major releases of Chrome, Edge, Firefox and Safari on operating systems still receiving vendor security updates. JavaScript and first-party cookies must be enabled. The application is designed for a minimum viewport width of 1024 CSS pixels on desktop; smaller screens should use the mobile layout or native application. Private browsing is supported, but browser settings that clear cookies on exit may require a new sign-in each time. Browser support applies equally to Free, Pro and Team; changing the subscription does not resolve an unsupported browser.
+
+## Fixing a blank page or repeated loading
+First check the Taskly status page for a Web application or Authentication incident. If the service is operational, reload the page and try a private window without extensions. Disable content blockers temporarily for Taskly if organizational rules permit. If the application works in private mode, clear site-specific cached files and cookies for Taskly, then sign in again. Clearing site data may remove unsaved local drafts; copy them elsewhere first. Do not clear all browsing data unless necessary. Confirm that the system clock is set automatically, because incorrect time can disrupt secure connections and sign-in.
+
+## Uploads and connectivity
+Taskly supports uploaded attachments up to 100 MB per file, subject to workspace storage limits: 100 MB for Free, 10 GB for Pro and 100 GB for Team. An upload may fail even when the file is below 100 MB if available workspace storage is insufficient. Try a stable network and keep the upload tab open until confirmation appears. Google Drive attachment links do not consume Taskly storage. If a corporate proxy blocks the application, ask the network administrator to permit HTTPS and secure WebSocket traffic on port 443 for the Taskly application domain.
+
+## Collecting useful troubleshooting information
+When contacting support, provide your browser name, full version, operating system, workspace ID, affected page and approximate UTC timestamp. Include whether the issue reproduces in private browsing or on another network. If available, supply the request ID from the error screen. A browser console screenshot may help, but redact authorization headers, session identifiers, email addresses of unrelated users and private task content. Taskly sessions expire after 24 hours of inactivity or seven calendar days from sign-in, whichever comes first. A routine sign-in prompt at either limit is expected and is not evidence of a service outage.

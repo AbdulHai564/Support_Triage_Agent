@@ -1,0 +1,13 @@
+# Integrations Google
+
+## Google Drive attachment links
+Google Drive linking is available on Free, Pro and Team. A member can attach a Drive file link to a task by selecting Add attachment > Google Drive and authorizing their Google account. Taskly stores the file reference, display name and link, not a copy of the Drive file. Linked files do not consume Taskly attachment storage. The original Google sharing permissions determine who can open the file; access to a Taskly task does not grant access to a restricted Drive document. An owner or admin cannot override Google permissions from Taskly.
+
+## Google Calendar synchronization
+Calendar synchronization is included in Pro and Team, including the Team trial. Each Taskly member may connect one Google account and choose one destination calendar. The integration creates calendar events for assigned tasks with due dates. Synchronization is one-way from Taskly to Google Calendar; editing a calendar event does not change the Taskly task. Updates usually arrive within five minutes. Tasks with date-only deadlines appear as all-day calendar events on the specified date. Completed tasks are removed from the synchronized calendar on the next successful update.
+
+## Resolving permission and synchronization issues
+Open Personal settings > Integrations > Google and check whether the relevant connection is active. If Google revoked access or the organization changed its app permissions, select Reconnect and approve the requested permissions. Verify that the task is assigned to your account and has a due date. For Calendar, confirm the destination calendar and wait five minutes after making a change. Taskly retries failed synchronization jobs after 1, 5 and 15 minutes before marking them failed. For a Drive link that opens with Access denied, request access from the file owner through Google rather than uploading sensitive documents to support.
+
+## Disconnecting and data handling
+Disconnecting Google stops new synchronization immediately. Calendar events previously created by Taskly remain in Google Calendar unless you remove them there. Existing Drive links remain attached to tasks and continue to follow Google sharing rules. When a workspace returns to Free, Calendar synchronization stops but Drive linking remains available. After upgrading, reconnect Calendar to resume synchronization; previously created calendar entries are not automatically cleaned up. If an issue persists, send support the workspace ID, task ID, affected integration type, UTC timestamp and error message. Do not provide Google passwords, authorization codes or access tokens. Deleting a Taskly workspace does not delete the original Google files or calendars.

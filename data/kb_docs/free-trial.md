@@ -1,0 +1,13 @@
+# Free Trial
+
+## Starting a Team trial
+Each new eligible Taskly workspace can activate one 14-calendar-day Team trial from Settings > Billing > Start trial. No payment card is required. The trial begins immediately and ends exactly 14 days after activation, using UTC timestamps. It includes 30 members, 100 active projects, 100 GB of storage, timeline views, Slack and Google Calendar integrations, API access at 600 requests per minute, complete workspace exports and Team audit logs. The trial does not renew automatically. A previously used trial cannot be restarted by changing the workspace name, removing members or changing ownership.
+
+## Purchasing a plan during the trial
+The workspace owner may purchase Pro for $29 per month or Team for $79 per month at any time. Payment ends the trial immediately and starts a new monthly subscription period at the selected plan's limits. Choosing Pro requires reducing membership to 10 or fewer, including reserved invitations. Excess projects become read-only and storage uploads are restricted if the workspace exceeds 10 GB. Purchasing Team preserves the trial's capacity. The first successful paid subscription charge is eligible for the standard 14-calendar-day refund window, measured from payment rather than trial activation.
+
+## What happens at trial expiration
+Taskly sends reminders to the owner three calendar days and one calendar day before expiry. Without an explicit purchase, the workspace returns to Free and no charge is collected. Free includes 3 members, 2 active projects and 100 MB of storage. The owner and two earliest joined non-owner members retain access if membership exceeds the cap. Other members are suspended; excess pending invitations are revoked. The two most recently updated active projects remain editable. Other active projects become read-only, and existing attachments remain downloadable even if storage exceeds the allowance.
+
+## Preparing for the end of the trial
+Use Settings > Billing to check the exact expiry timestamp and current usage. If you intend to stay on Free, archive projects, remove unnecessary invitations and download a full workspace export before the trial ends. Full ZIP exports, Slack notifications, Google Calendar synchronization and API access are unavailable on Free. Existing linked Google Drive files remain accessible according to Google permissions. If a trial ends earlier than expected, contact support with the workspace ID and trial start timestamp. Trial extensions are not offered through self-service, and support does not guarantee an extension. No cancellation is necessary to avoid a charge on an unconverted trial.

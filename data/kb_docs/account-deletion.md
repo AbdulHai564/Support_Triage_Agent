@@ -1,0 +1,13 @@
+# Account Deletion
+
+## Personal account versus workspace deletion
+Deleting a personal Taskly account removes the user's profile and workspace memberships. It is different from deleting a workspace, which affects projects, files and all members of that workspace. A user who owns a workspace must transfer ownership to an existing administrator or request deletion of that workspace before requesting personal account deletion. Canceling a subscription alone does not satisfy this requirement. Workspace administrators cannot delete another person's Taskly account; they can remove that person's membership from their workspace. Personal deletion is available on Free, Pro and Team.
+
+## Requesting deletion
+Open Personal settings > Privacy > Delete account, confirm your password and complete 2FA if enabled. For workspace deletion, the owner opens Settings > General > Delete workspace and enters the workspace name to confirm. Both actions begin a 30-calendar-day recovery period immediately. The affected account or workspace becomes inaccessible, and active sessions or workspace API credentials are revoked as applicable. Workspace deletion stops future subscription renewals immediately but does not automatically refund the remaining paid period. Export required information before confirming either deletion action.
+
+## Recovery and permanent removal
+Contact support within 30 calendar days of the deletion request timestamp if you need to reverse it. Support verifies the requester and restores eligible data; revoked sessions and credentials must be recreated. A restored workspace starts on Free unless the owner purchases a paid subscription, and Free capacity rules apply. After the recovery period ends, deleted content is permanently removed from primary systems. Encrypted backup copies expire within a further 35 calendar days and are not available for individual customer recovery. Financial transaction records are retained for seven years independently of workspace content deletion.
+
+## Preparing and verifying the request
+All plans allow CSV task exports; Pro and Team owners may request a complete workspace ZIP export. Export links expire 24 hours after generation, so download the archive before starting deletion. Check linked services separately: deleting Taskly does not delete files stored in Google Drive or messages already sent to Slack. Where a deleted personal account contributed to a shared workspace, task comments and activity remain with the author label Deleted user to preserve project history. For a deletion confirmation or recovery request, provide the account email, workspace ID if relevant and request timestamp. Never share passwords or recovery codes with support.

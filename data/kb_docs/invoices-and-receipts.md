@@ -1,0 +1,13 @@
+# Invoices And Receipts
+
+## Finding billing records
+The workspace owner can download billing documents from Settings > Billing > History. Each successful subscription payment generates an invoice and payment receipt within one hour. Documents are delivered as searchable PDF files and are also sent to the workspace billing email. A receipt confirms that payment was collected; an invoice describes the amount due for a particular subscription period. Free workspaces do not generate recurring $0 invoices. Pro and Team invoices show their respective $29 and $79 monthly subscription prices in USD, unless a prorated adjustment applies.
+
+## Billing profile and corrections
+Open Settings > Billing > Billing profile to update the organization name, billing contact and billing address used for future invoices. Only the workspace owner can save these changes. Updating the profile does not automatically rewrite previously issued documents. If a historical invoice contains an incorrect organization name or address, contact billing support with the invoice number and requested correction within 30 calendar days of issue. Support may issue a corrected document while preserving the original transaction reference. The payment amount and settlement date cannot be changed through a billing profile edit.
+
+## Missing invoices or receipts
+Wait up to one hour after a successful payment before troubleshooting a missing receipt. Verify that the payment appears as Paid in Billing History, rather than Pending or Failed. Check the billing email address and spam folder, then select Resend receipt. The resend action is limited to three attempts per hour per workspace. Failed payment attempts do not produce paid receipts. If the invoice is still missing after the first hour, provide support with the workspace ID, payment date, amount and transaction reference. Never provide full payment card details.
+
+## Records after cancellation or deletion
+Owners can continue downloading past invoices from a canceled workspace that remains on Free. Download important records before deleting a workspace or personal account. Taskly retains financial transaction records for seven years, even when associated workspace content is deleted. Once the workspace is inaccessible, the former owner must contact support and verify ownership to request retained billing records. A successful refund creates a separate credit record; the original receipt remains available and is not silently removed from history. For refund timing or eligibility questions, refer to the refund-policy article rather than treating a corrected invoice as a refund approval.
